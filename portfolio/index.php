@@ -11,10 +11,10 @@
 <body>
 
     <nav>
-        <a href="html/education.html">Education</a> |
-        <a href="html/experience.html">Experience</a> |
-        <a href="html/projects.html">Projects</a> |
-        <a href="html/contactme.html">Contact</a>
+        <a href="html/education.php">Education</a> |
+        <a href="html/experience.php">Experience</a> |
+        <a href="html/projects.php">Projects</a> |
+        <a href="html/contactme.php">Contact</a>
     </nav>
 
     <hr>
